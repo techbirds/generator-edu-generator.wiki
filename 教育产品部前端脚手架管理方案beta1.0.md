@@ -11,7 +11,7 @@
 
 # 结构
 
-* [edu-component-base](https://github.com/techbirds/generator-edu-component-base)
+* [edu-front-base](https://github.com/techbirds/generator-edu-front-base)
    * [edu-front-common-module](https://github.com/techbirds/generator-edu-front-common-module)
    * [edu-front-common-component](https://github.com/techbirds/generator-edu-front-common-component)
    * [edu-front-common-cache](https://github.com/techbirds/generator-edu-front-common-cache)
