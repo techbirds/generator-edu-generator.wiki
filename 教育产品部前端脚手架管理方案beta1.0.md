@@ -75,7 +75,7 @@ npm uninstall -g generator-edu-front-component-unit
    * [通用缓存](https://nei.netease.com/spec/detail/?id=10077)
    * [通用组件](https://nei.netease.com/spec/detail/?id=10060)
    * [业务组件](https://nei.netease.com/spec/detail/template/?id=10269)
-* [yeoman](http://yeoman.io)
+* [YEOMAN](http://yeoman.io)
 * [NEI](https://nei.netease.com)
 
 # TODO
