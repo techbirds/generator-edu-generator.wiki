@@ -83,6 +83,7 @@ npm uninstall -g generator-edu-front-component-unit
 - [ ] 1. 增加浏览器预览功能的入口，不过仍然鼓励大家多多编写测试用例。
 - [ ] 2. 优化脚手架生成器文档
 - [ ] 3. `generator-edu-front-base`抽象优化
+- [ ] 4. 更加智能化，譬如依赖下载源的智能切换等
 
 
 
